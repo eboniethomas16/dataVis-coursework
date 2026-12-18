@@ -41,3 +41,22 @@ By combining spatial maps, borough-level metrics, and correlation analyses, the 
 
 #### Color-Coded Risk Categories
 - Custom bins and color palettes highlight high-risk vs. low-risk boroughs on the maps.
+
+## 📈 Results & Key Findings
+
+The analysis highlights the potential of urban green infrastructure to mitigate climate-related risks and improve urban livability across London.
+
+- **Building Heat Risk:** Increasing tree canopy coverage alone may have a limited impact on building heat risk. However, trees and vegetation can help mitigate the urban heat island effect through shading and evapotranspiration, particularly in densely populated urban areas.
+- **Flood Risk Mitigation:** Parks incorporating flood storage infrastructure, such as reservoirs and stormwater retention systems, could substantially reduce flood vulnerability for residential and commercial properties in high-risk boroughs.
+- **Stormwater Management:** Trees and green spaces improve soil permeability, intercept rainfall and reduce surface runoff, helping alleviate pressure on drainage systems and surrounding waterways.
+- **Climate Resilience:** Strategic investment in green infrastructure can help London adapt to increasing climate-related risks associated with global warming.
+
+### 💡 Recommendations
+
+- Prioritise tree planting in densely built-up boroughs with low canopy coverage and high heat exposure.
+- Redesign suitable existing parks to incorporate flood storage and sustainable drainage systems.
+- Use borough-level climate risk indicators to inform targeted investments in green infrastructure.
+
+### Conclusion
+
+While increasing canopy coverage alone is unlikely to eliminate building heat or flood risks, combining strategic tree planting, park expansion and sustainable water management presents a multifaceted approach to strengthening London's climate resilience and creating a healthier, more sustainable and livable urban environment.
